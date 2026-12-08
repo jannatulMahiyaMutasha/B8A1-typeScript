@@ -6,6 +6,7 @@ The solutions.ts file includes solutions to all eight problems, covering optiona
 Blog Posts
 1. [Type Aliases vs Interfaces in TypeScript](./type-vs-interface.md)
 2. [Understanding any, unknown and never in TypeScript](./any-unknown-never.md)
+   
 Project Files
 - solutions.ts — All eight TypeScript problem solutions.
 - type-vs-interface.md — Blog post comparing type aliases and interfaces.
