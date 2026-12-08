@@ -17,5 +17,7 @@ Project Files
 How to Run
 
 Make sure Node.js and TypeScript are installed. Compile the TypeScript file with:
+
 npx tsc solutions.ts
+
 This generates a JavaScript file named solutions.js. The assignment source file is solutions.ts.
