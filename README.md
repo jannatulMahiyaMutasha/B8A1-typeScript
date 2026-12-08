@@ -1,5 +1,7 @@
 TypeScript Assignment: Problem Solving & OOP
+
 Assignment Overview
+
 This repository contains my TypeScript assignment for Modules 1, 2 and 3.
 
 The solutions.ts file includes solutions to all eight problems, covering optional parameters, union types, readonly tuples, generics, interfaces, classes, access modifiers, inheritance and Promises.
